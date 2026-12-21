@@ -18,9 +18,7 @@ Simulador de una red de transporte urbano de colectivos. Muestra cómo circulan 
 7. [Interpretación de resultados](#7-interpretación-de-resultados)
 8. [Indicadores](#8-indicadores)
 9. [Ejemplo de uso](#9-ejemplo-de-uso)
-10. [Condiciones y entrega](#10-condiciones-y-entrega)
-11. [Documentación a presentar](#11-documentación-a-presentar)
-12. [Autor](#12-autor)
+10. [Autor](#10-autor)
 
 ---
 
@@ -200,35 +198,11 @@ Fragmento de la salida, con una advertencia de colectivo lleno:
 - **Línea 6-IDA (0,15):** ocupación muy baja. Comparte sus primeras paradas (por ejemplo *1 De Marzo, 405* y *Marcos A. Zar*) con otras líneas que ya pasaron y se llevaron a los pasajeros, por eso empieza vacía y nunca supera los 3 a bordo.
 - **Demás líneas (0,37 a 0,63):** capacidad de sobra, pero no desaprovechadas.
 
-## 10. Condiciones y entrega
-
-- Trabajo **individual**.
-- Envío al sitio de la materia.
-- Consultas en las clases prácticas; desarrollo en horario extra clase.
-
-| Presentación | Fecha |
-|--------------|:-----:|
-| Primera presentación (Incremento 1) | 11/06/25 |
-| Presentación final (Incremento 2) | 24/06/25 |
-
-## 11. Documentación a presentar
-
-1. Introducción
-2. Planteo del problema
-3. Análisis de las estructuras seleccionadas
-4. Diagrama de clases
-5. Implementación de la solución
-6. Manual de funcionamiento (ingreso de datos, pruebas, resultados de salida)
-7. Errores detectados (si existe alguno y bajo qué condiciones se produce)
-8. Lotes de prueba
-9. Posibles mejoras y extensiones
-10. Conclusiones
-
-## 12. Autor
+## 10. Autor
 
 | Nombre | Legajo | Usuario de GitHub |
 |--------|--------|-------------------|
-| *Completar* | | |
+| Juan Manuel Acosta | | |
 
 ---
 
