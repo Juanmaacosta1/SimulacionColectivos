@@ -200,9 +200,9 @@ Fragmento de la salida, con una advertencia de colectivo lleno:
 
 ## 10. Autor
 
-| Nombre | Legajo | Usuario de GitHub |
+| Nombre | Apellido| Usuario de GitHub |
 |--------|--------|-------------------|
-| Juan Manuel Acosta | | |
+| Juan Manuel  |acosta | |
 
 ---
 
